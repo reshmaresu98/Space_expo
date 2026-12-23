@@ -5,6 +5,7 @@ body{
     background-position: center;
     min-height: 100vh;
     font-family: "Orbitron", sans-serif;
+    
 
 }
 h1{
@@ -14,21 +15,28 @@ h1{
     
 }
 .btn-container{
-    background-color: #d5d7d6;
     border: none;
     color: white;
     text-align: center;
     text-decoration: none;
     width: fit-content;
-    display: flexbox;
+    
     font-size: 20px;
     margin: 0 auto;
     cursor: pointer;
     color: black;
     font-family:monospace;
+    gap: 20px;
 }
 button{
     padding: 10px 20px;
     border: none;
+    margin:0;
     font-family: "Orbitron", sans-serif;
+    align-items: center;
+}
+.highlight{
+    text-decoration: underline;
+    text-decoration-color: #fcfcfb;
+    text-underline-offset: 7px;
 }
